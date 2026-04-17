@@ -4,8 +4,8 @@
 
 | Name | SRN |
 |------|-----|
-| Sagar K | PES2UG24CS424 |
-| S Vinyas Gangadkar | PES2UG24CS418 |
+| Sushant Hiremath| PES2UG24CS542 |
+| Srujan | PES2UG24CS526 |
 
 ---
 
